@@ -7,37 +7,37 @@
   "items": [
     {
       "slug": "legal-services-subscription",
-      "title": "Ongoing Legal Advisory",
-      "description": "Retainer-based legal support with ongoing compliance monitoring, contract review, and priority access to counsel in UAE.",
+      "title": "Legal services subscription in the UAE",
+      "description": "Legal support for UAE businesses on a monthly subscription from USD 990: contract review and drafting, legal memos and legal research. See what is included and what is not.",
       "url": "https://regulex-legal.com/legal-services-subscription"
     },
     {
       "slug": "structuring-private-clients",
-      "title": "Structuring & Private Clients",
+      "title": "Holding company & asset structuring in the UAE",
       "description": "Business relocation, asset structuring, nominee arrangements, holding company design, and wealth preservation in UAE.",
       "url": "https://regulex-legal.com/structuring-private-clients"
     },
     {
       "slug": "corporate",
-      "title": "Corporate Structuring & M&A",
+      "title": "Corporate lawyers in the UAE: structuring & M&A",
       "description": "Entity formation, governance, shareholder agreements, mergers, acquisitions across UAE Mainland, DIFC, ADGM.",
       "url": "https://regulex-legal.com/corporate"
     },
     {
       "slug": "commercial-law",
-      "title": "Commercial Law & International Trade",
+      "title": "Commercial lawyers in the UAE: contracts & trade",
       "description": "Drafting, review, and negotiation of commercial contracts, supply agreements, and cross-border trade documentation in UAE.",
       "url": "https://regulex-legal.com/commercial-law"
     },
     {
       "slug": "legal-drafting",
-      "title": "Legal Drafting & Risk Protection",
+      "title": "Legal drafting services in the UAE",
       "description": "Professional legal document drafting services in the UAE: contracts, NDAs, MOUs, board resolutions, and corporate governance documents across UAE jurisdictions.",
       "url": "https://regulex-legal.com/legal-drafting"
     },
     {
       "slug": "international-arbitration",
-      "title": "International Arbitration & Disputes",
+      "title": "International arbitration lawyers in the UAE",
       "description": "Representation in complex commercial arbitration under LCIA, DIAC, ICC rules. Multimillion-dollar dispute resolution in UAE.",
       "url": "https://regulex-legal.com/international-arbitration"
     }

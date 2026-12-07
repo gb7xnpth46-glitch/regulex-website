@@ -101,6 +101,50 @@
   to = "/news-publications/:splat"
   status = 301
 
+# The old copy of the home page.
+[[redirects]]
+  from = "/regulex"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/regulex.html"
+  to = "/"
+  status = 301
+  force = true
+
+# Build sources are not part of the site.
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/scripts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package-lock.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify.toml"
+  to = "/404.html"
+  status = 404
+  force = true
+
 # Clean URLs - serve .html files without extension
 [[headers]]
   for = "/*"
