@@ -9,6 +9,9 @@
     try {
       params = params || {};
       params.page_path = location.pathname;
+      /* The Google tag is loaded through Tag Manager; without an explicit
+         destination it ignores events sent from the page (checked 7 Dec 2026). */
+      params.send_to = 'G-6584CLHQLY';
       gtag('event', name, params);
     } catch (e) {}
   }
