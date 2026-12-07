@@ -1,7 +1,39 @@
 {
   "notice": "General public information from REGULEX Legal Consultancy. Not legal advice; verify rules against current official sources. Scope and fees are agreed with REGULEX directly.",
-  "count": 27,
+  "count": 29,
   "items": [
+    {
+      "slug": "holding-company-in-uae",
+      "title": "Holding Companies in the UAE: Law, Registries and Tax Points",
+      "description": "What a holding company is under UAE law, where it can be registered (mainland, free zones, DIFC, ADGM, offshore), what it may do, and the tax points.",
+      "datePublished": "2026-12-07",
+      "type": "article",
+      "url": "https://regulex-legal.com/news-publications/holding-company-in-uae"
+    },
+    {
+      "slug": "liquidation-in-uae",
+      "title": "Company Liquidation in the UAE: Steps, Liquidator, Creditors",
+      "description": "How a solvent company is dissolved and liquidated in the UAE: who decides, the liquidator, notice to creditors, tax and labour clearances, free zones.",
+      "datePublished": "2026-12-07",
+      "type": "article",
+      "url": "https://regulex-legal.com/news-publications/liquidation-in-uae"
+    },
+    {
+      "slug": "regulation-of-mainland",
+      "title": "UAE Company Law: The Commercial Companies Law and the LLC",
+      "description": "UAE company law for mainland companies: Federal Decree-Law No. 32 of 2021 as amended in 2025, the five company forms, LLC rules by article, foreign ownership.",
+      "datePublished": "2026-12-07",
+      "type": "article",
+      "url": "https://regulex-legal.com/news-publications/regulation-of-mainland"
+    },
+    {
+      "slug": "uae-civil-code-civil-transactions-law",
+      "title": "UAE Civil Code: New Civil Transactions Law and Your Contracts",
+      "description": "The UAE Civil Code in force is Federal Decree-Law No. 25 of 2025, effective 1 June 2026. What it governs, what changed and what to check in contracts.",
+      "datePublished": "2026-12-07",
+      "type": "article",
+      "url": "https://regulex-legal.com/news-publications/uae-civil-code-civil-transactions-law"
+    },
     {
       "slug": "labour-contract-uae-employers-guide",
       "title": "Labour contract in the UAE: what it must contain, how it is registered and what it cannot say",
@@ -201,22 +233,6 @@
       "datePublished": "2025-05-01",
       "type": "article",
       "url": "https://regulex-legal.com/news-publications/medical-advice-uae"
-    },
-    {
-      "slug": "liquidation-in-uae",
-      "title": "Company Liquidation in the UAE",
-      "description": "Comprehensive guide to dissolution and liquidation procedures in the UAE. Learn about voluntary vs compulsory liquidation, free zone procedures, creditor claims, and liquidator roles.",
-      "datePublished": "2024-10-01",
-      "type": "article",
-      "url": "https://regulex-legal.com/news-publications/liquidation-in-uae"
-    },
-    {
-      "slug": "regulation-of-mainland",
-      "title": "Regulation of Mainland Companies",
-      "description": "Analysis of Federal Decree-Law No. 32/2021 covering corporate governance, foreign ownership, minimum capital, and compliance obligations for mainland UAE companies.",
-      "datePublished": "2024-08-01",
-      "type": "article",
-      "url": "https://regulex-legal.com/news-publications/regulation-of-mainland"
     }
   ]
 }

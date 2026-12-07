@@ -56,15 +56,9 @@
   </url>
   <url>
     <loc>https://regulex-legal.com/news-publications</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://regulex-legal.com/news-publications/liquidation-in-uae</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://regulex-legal.com/news-publications/medical-advice-uae</loc>
@@ -74,12 +68,6 @@
   </url>
   <url>
     <loc>https://regulex-legal.com/news-publications/newsletter-1</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://regulex-legal.com/news-publications/regulation-of-mainland</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
@@ -213,6 +201,30 @@
   </url>
   <!-- guides:end -->
   <!-- practical:start -->
+  <url>
+    <loc>https://regulex-legal.com/news-publications/regulation-of-mainland</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://regulex-legal.com/news-publications/holding-company-in-uae</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://regulex-legal.com/news-publications/uae-civil-code-civil-transactions-law</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://regulex-legal.com/news-publications/liquidation-in-uae</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://regulex-legal.com/news-publications/maternity-leave-uae-employers-guide</loc>
     <lastmod>2026-11-21</lastmod>
