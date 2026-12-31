@@ -170,6 +170,11 @@
     Access-Control-Allow-Origin = "*"
 
 [[headers]]
+  for = "/assets/redesign/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
   for = "/assets/img/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000"
