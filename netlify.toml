@@ -8,6 +8,13 @@
   to = "/"
   status = 301
 
+# Seasonal greeting pages, hosted in a separate project.
+[[redirects]]
+  from = "/2027/*"
+  to = "https://regulex-cards-2027.netlify.app/2027/:splat"
+  status = 200
+  force = true
+
 # Addresses of the previous site that Google still requests (Search Console, Page indexing, 2026-11-14).
 [[redirects]]
   from = "/services/corporate"
